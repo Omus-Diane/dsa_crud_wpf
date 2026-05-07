@@ -1,0 +1,89 @@
+﻿<Window x:Class="CRUD_Activity.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CRUD_Activity"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Center" Height="28" Margin="0,16,0,0" TextWrapping="Wrap" 
+            Text="Students" VerticalAlignment="Top" Width="368" FontSize="20" FontWeight="Bold" 
+            TextAlignment="Center"/>
+
+        <DataGrid HorizontalAlignment="Center" Height="201" Margin="0,52,0,0" VerticalAlignment="Top" Width="708"
+          Background="LightGray" x:Name="StudentsDataGrid" ItemsSource="{Binding Students}" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Student ID" Binding="{Binding StudentID}" Width="*"/>
+                <DataGridTextColumn Header="Year Level" Binding="{Binding YearLevel}" Width="*"/>
+                <DataGridTextColumn Header="Section" Binding="{Binding Section}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,264,0,0">
+
+            <StackPanel Margin="8">
+                <TextBlock Text="Name" Margin="0,0,0,5"/>
+                    <TextBox Name="txtName" Width="120" Height="25"/>
+            </StackPanel>
+
+
+            <StackPanel Margin="8">
+                <TextBlock Text="Student ID"
+                           Margin="0,0,0,5"/>
+                <TextBox Name="txtID"
+                         Width="120"
+                         Height="25"/>
+            </StackPanel>
+
+            <StackPanel Margin="8">
+                <TextBlock Text="Year Level"
+                           Margin="0,0,0,5"/>
+                <TextBox Name="txtLevel"
+                         Width="120"
+                         Height="25"/>
+            </StackPanel>
+
+            <StackPanel Margin="8">
+                <TextBlock Text="Section"
+                           Margin="0,0,0,5"/>
+                <TextBox Name="txtSection"
+                         Width="120"
+                         Height="25"/>
+            </StackPanel>
+
+            <StackPanel Margin="15,20,0,0">
+
+                <Button Name="addButton"
+                        Content="Add"
+                        Width="80"
+                        Height="25"
+                        Margin="0,0,0,5"
+                        Click="addButton_Click"/>
+
+                <Button Name="updateButton"
+                        Content="Update"
+                        Width="80"
+                        Height="25"
+                        Margin="0,0,0,5"
+                        Click="updateButton_Click"/>
+
+                <Button Name="removeButton"
+                        Content="Remove"
+                        Width="80"
+                        Height="25"
+                        Margin="0,0,0,5"
+                        Click="removeButton_Click"/>
+
+                <Button Name="clearButton"
+                        Content="Clear"
+                        Width="80"
+                        Height="25"
+                        Click="clearButton_Click"/>
+
+            </StackPanel>   
+
+        </StackPanel>
+    </Grid>
+</Window>

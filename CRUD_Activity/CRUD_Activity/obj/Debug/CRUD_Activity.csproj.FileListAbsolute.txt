@@ -1,0 +1,15 @@
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\bin\Debug\CRUD_Activity.exe.config
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\bin\Debug\CRUD_Activity.exe
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\bin\Debug\CRUD_Activity.pdb
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.csproj.AssemblyReference.cache
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\MainWindow.g.cs
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\App.g.cs
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity_MarkupCompile.cache
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity_MarkupCompile.lref
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\MainWindow.baml
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.g.resources
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.Properties.Resources.resources
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.csproj.GenerateResource.cache
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.csproj.CoreCompileInputs.cache
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.exe
+C:\Users\25-002s\Documents\CRUD_Activity\CRUD_Activity\obj\Debug\CRUD_Activity.pdb
